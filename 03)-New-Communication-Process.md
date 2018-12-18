@@ -1,10 +1,10 @@
-To find the Ethernet name (EN):
+To find the Ethernet name (enp3s0):
 ~~~
 ifconfig
 ~~~
 To change the IP of the Ethernet:
 ~~~
-sudo ifconfig EN IP
+sudo ifconfig enp3s0 IP
 ~~~
 Note: IP should be something like this:
 192.168.1.x -> 0<x<255 and x!=10 
