@@ -42,3 +42,8 @@ use catkin make to compile package and then use below command:
 ```
 rosrun robot_upstart install robot_startup/launch/robot.launch --job surena_robot_ros --symlink
 ```
+to uninstall startup demon: 
+```
+rosrun robot_upstart uninstall surena_robot_ros
+```
+after each change cycle we should kill ros launch and ros master in linux monitor process list
