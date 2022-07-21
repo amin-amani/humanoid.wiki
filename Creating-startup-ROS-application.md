@@ -46,4 +46,4 @@ to uninstall startup demon:
 ```
 rosrun robot_upstart uninstall surena_robot_ros
 ```
-after each change cycle we should kill ros launch and ros master in linux monitor process list
+after each change cycle we should kill ros launch and ros master in linux monitor process list, then start it again.
